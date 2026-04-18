@@ -1,0 +1,35 @@
+{
+  "name": "mamaos-backend",
+  "version": "1.0.0",
+  "description": "MamaOS Restaurant Backend - Kenya",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "migrate": "node src/db/migrate.js",
+    "seed": "node src/db/seed.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "pg": "^8.11.3",
+    "bcrypt": "^5.1.1",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.2",
+    "multer": "^1.4.5-lts.1",
+    "tesseract.js": "^5.0.3",
+    "natural": "^6.10.4",
+    "fuse.js": "^7.0.0",
+    "ws": "^8.16.0",
+    "node-cron": "^3.0.3",
+    "@anthropic-ai/sdk": "^0.20.0",
+    "winston": "^3.11.0",
+    "express-rate-limit": "^7.1.5",
+    "helmet": "^7.1.0",
+    "compression": "^1.7.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
